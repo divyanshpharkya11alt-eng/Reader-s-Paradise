@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reader's Paradise — Books &amp; Shelves, Indore</title>
+    <meta
+      name="description"
+      content="Explore feel-good lit, trending reads, and every curated bookshelf at Reader's Paradise, Shop No. 45, Apollo Square, Indore."
+    />
+    <meta property="og:title" content="Reader's Paradise — Books &amp; Shelves, Indore" />
+    <meta
+      property="og:description"
+      content="Explore feel-good lit, trending reads, and every curated bookshelf at Reader's Paradise, Shop No. 45, Apollo Square, Indore."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Archival Literary Typography: Fraunces + Plus Jakarta Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/animations.css" />
+  </head>
+  <body>
+    <!-- Animated Boy Reading Loading Screen (3 Rotating Variations) -->
+    <div
+      class="boy-loader"
+      id="boy-loader"
+      role="status"
+      aria-live="polite"
+      aria-label="Loading Reader's Paradise shelves"
+      data-testid="boy-loader"
+    >
+      <div class="boy-loader__card">
+        <div class="boy-loader__brand">READER'S PARADISE · INDORE</div>
+        <div class="loader-stage boy-pose--sitting" data-loader-stage>
+          <img
+            class="loader-stage__img"
+            data-loader-img
+            src="./assets/images/boy-sitting.jpg"
+            alt="Small boy sitting cross-legged reading a book and flipping a page"
+            width="224"
+            height="224"
+          />
+          <div class="flip-book-badge" aria-hidden="true">
+            <div class="flip-book-badge__spread">
+              <span class="flip-book-badge__half flip-book-badge__half--left"></span>
+              <span class="flip-book-badge__half flip-book-badge__half--right"></span>
+              <span class="flip-book-badge__leaf"></span>
+            </div>
+          </div>
+        </div>
+        <p class="boy-loader__caption" data-loader-caption>Flipping through our shelves…</p>
+        <p class="boy-loader__sub" data-loader-subcaption>Cozy corner · Shop No. 45, Apollo Square</p>
+        <div class="boy-loader__track" aria-hidden="true">
+          <div class="boy-loader__bar" data-loader-progress></div>
+        </div>
+        <button type="button" class="boy-loader__skip" data-loader-skip>Enter bookstore</button>
+      </div>
+    </div>
+
+    <!-- Floating 3-Zone Header (No Login, No Sign-Up, No Merch) -->
+    <header class="site-header" id="site-header">
+      <div class="site-header__inner">
+        <a href="./index.html" class="brand-link" aria-label="Reader's Paradise Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path
+                d="M3 6.5C3 5.4 3.9 4.5 5 4.5H10.5C12.4 4.5 14 6.1 14 8V22.5C14 21.1 12.9 20 11.5 20H5C3.9 20 3 19.1 3 18V6.5Z"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M25 6.5C25 5.4 24.1 4.5 23 4.5H17.5C15.6 4.5 14 6.1 14 8V22.5C14 21.1 15.1 20 16.5 20H23C24.1 20 25 19.1 25 18V6.5Z"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span>Reader's Paradise</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#talk-now" class="site-nav__link">Talk Now</a>
+          <a href="#book-recommendations" class="site-nav__link">Recommendations</a>
+          <a href="./pages/store.html" class="site-nav__link">Shelf Map</a>
+          <a href="#visit-store" class="site-nav__link">Visit Store</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn-primary-nav" id="nav-find-book">
+            Find a Book <span aria-hidden="true">→</span>
+          </button>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-open"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer__top">
+        <span class="brand-link">Reader's Paradise</span>
+        <button
+          type="button"
+          class="mobile-drawer__close"
+          id="mobile-menu-close"
+          aria-label="Close navigation menu"
+        >
+          ×
+        </button>
+      </div>
+      <nav class="mobile-drawer__links" aria-label="Mobile navigation">
+        <a href="#talk-now" class="mobile-drawer__link">In the Talk Now</a>
+        <a href="#book-recommendations" class="mobile-drawer__link">Book Recommendations</a>
+        <a href="./pages/store.html" class="mobile-drawer__link">Store &amp; Shelf Map</a>
+        <a href="#visit-store" class="mobile-drawer__link">Visit Store</a>
+      </nav>
+      <div class="mobile-drawer__foot">
+        Shop No. 45, Apollo Square, L.G, Race Course Rd, Janjeerwala Chouraha, Indore · +91 74009 07447
+      </div>
+    </div>
+
+    <main>
+      <div class="page-light-canvas">
+        <!-- Archival Editorial Hero + Interactive 3D Clothbound Hardcover Book Showcase -->
+        <section class="hero" aria-labelledby="hero-heading">
+          <div class="hero__inner">
+            <div class="hero-grid">
+              <div class="hero-copy">
+                <p class="hero-dateline">
+                  SHOP NO. 45 · APOLLO SQUARE, INDORE · 100 CURATED VOLUMES
+                </p>
+                <h1 class="hero__title" id="hero-heading">
+                  Stories worth <em>carrying</em> home.
+                </h1>
+                <p class="hero__subtitle">
+                  Feel-good lit, cult classics, manga &amp; indie favourites for everybody who reads
+                  — mapped shelf by shelf inside Reader's Paradise.
+                </p>
+
+                <!-- Search Bar (Submits with Animated Boy Reading Transition) -->
+                <form class="hero-search" id="hero-search-form" role="search" aria-label="Search books">
+                  <div class="hero-search__field">
+                    <label class="sr-only" for="hero-search-input">
+                      Search by title, author, genre, or bookshelf number
+                    </label>
+                    <input
+                      type="search"
+                      id="hero-search-input"
+                      class="hero-search__input"
+                      placeholder="Search title, author, genre, or shelf (e.g. Midnight, Kafka, A-03)…"
+                      autocomplete="off"
+                    />
+                    <button
+                      type="button"
+                      class="hero-search__clear"
+                      id="hero-search-clear"
+                      aria-label="Clear search query"
+                      hidden
+                    >
+                      ×
+                    </button>
+                  </div>
+                  <button type="submit" class="hero-search__submit" aria-label="Search books">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.4" />
+                      <path
+                        d="M20 20L16.2 16.2"
+                        stroke="currentColor"
+                        stroke-width="2.4"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </button>
+                </form>
+
+                <div class="hero-facts">
+                  <span><strong>100</strong> Real Editions</span>
+                  <span aria-hidden="true">·</span>
+                  <span><strong>12</strong> Shelves (T–K)</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Open Daily 11 AM – 9 PM</span>
+                </div>
+              </div>
+
+              <!-- Interactive "Shelf Catch" Boy Book-Catching Mini-Game -->
+              <div class="hero-mascot-col">
+                <div
+                  class="hero-mascot-frame shelf-game-shell"
+                  id="hero-boy-frame"
+                  data-testid="hero-boy-game"
+                  data-game-state="title"
+                >
+                  <canvas
+                    id="shelf-game-canvas"
+                    class="shelf-game-canvas"
+                    aria-label="Shelf Catch interactive book-catching game canvas"
+                  ></canvas>
+
+                  <!-- Top Perimeter HUD (Active Play & Paused) -->
+                  <div class="shelf-game-hud" id="shelf-game-hud" hidden>
+                    <div class="game-hud-group">
+                      <span class="game-hud-kicker">SCORE</span>
+                      <span class="game-hud-val tabular-nums" id="game-hud-score">0</span>
+                      <span class="game-hud-combo tabular-nums" id="game-hud-streak" hidden>x2</span>
+                    </div>
+
+                    <div class="game-hud-group game-hud-group--center">
+                      <span class="game-hud-kicker">TIME</span>
+                      <span class="game-hud-val tabular-nums" id="game-hud-time">30s</span>
+                    </div>
+
+                    <div class="game-hud-right">
+                      <div
+                        class="game-hud-hearts"
+                        id="game-hud-hearts"
+                        role="img"
+                        aria-label="3 of 3 bookmark hearts left"
+                      >
+                        <span class="game-heart is-full" aria-hidden="true"></span>
+                        <span class="game-heart is-full" aria-hidden="true"></span>
+                        <span class="game-heart is-full" aria-hidden="true"></span>
+                      </div>
+                      <button
+                        type="button"
+                        class="game-icon-btn"
+                        id="game-btn-mute"
+                        tabindex="-1"
+                        aria-label="Mute game sound"
+                        aria-pressed="false"
+                        title="Mute (M)"
+                      >
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                          <path
+                            d="M11 5L6 9H3V15H6L11 19V5Z"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M15.5 8.5C16.8 9.8 16.8 14.2 15.5 15.5"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                          />
+                        </svg>
+                      </button>
+                      <button
+                        type="button"
+                        class="game-icon-btn"
+                        id="game-btn-pause"
+                        tabindex="-1"
+                        aria-label="Pause game"
+                        title="Pause (P)"
+                      >
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                          <rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor" />
+                          <rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor" />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Title Screen Overlay (Sitting & Reading Boy) -->
+                  <div class="shelf-game-overlay" id="shelf-game-title">
+                    <div class="game-title-mascot boy-pose--sitting">
+                      <img
+                        class="boy-anim-img"
+                        src="./assets/images/boy-sitting.jpg"
+                        alt="Small boy sitting cross-legged reading a book and flipping a page"
+                        width="168"
+                        height="168"
+                      />
+                      <div class="flip-book-badge flip-book-badge--sm" aria-hidden="true">
+                        <div class="flip-book-badge__spread">
+                          <span class="flip-book-badge__half flip-book-badge__half--left"></span>
+                          <span class="flip-book-badge__half flip-book-badge__half--right"></span>
+                          <span class="flip-book-badge__leaf"></span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="game-title-lockup">
+                      <svg class="game-title-crest" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path
+                          d="M3 5.5C3 4.67 3.67 4 4.5 4H10C11.66 4 13 5.34 13 7V20C13 18.9 12.1 18 11 18H4.5C3.67 18 3 17.33 3 16.5V5.5Z"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        />
+                        <path
+                          d="M21 5.5C21 4.67 20.33 4 19.5 4H14C12.34 4 11 5.34 11 7V20C11 18.9 11.9 18 13 18H19.5C20.33 18 21 17.33 21 16.5V5.5Z"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        />
+                      </svg>
+                      <h2 class="game-title-heading">Shelf Catch</h2>
+                    </div>
+
+                    <p class="game-title-desc">
+                      Catch falling books for 30s · Golden editions +35 · Dodge spilled chai
+                    </p>
+
+                    <button
+                      type="button"
+                      class="btn-crimson game-start-btn"
+                      id="game-btn-start"
+                      data-start="true"
+                    >
+                      Play Shelf Catch <span aria-hidden="true">→</span>
+                    </button>
+
+                    <p class="game-control-hint">Mouse / Touch Drag or ← → Keys</p>
+                  </div>
+
+                  <!-- Pause Overlay -->
+                  <div class="shelf-game-overlay shelf-game-overlay--modal" id="shelf-game-pause" hidden>
+                    <div class="game-modal-card">
+                      <h3 class="game-modal-card__title">Game Paused</h3>
+                      <p class="game-modal-card__sub">Your shelves are waiting right where you left them.</p>
+                      <div class="game-modal-card__actions">
+                        <button type="button" class="btn-crimson game-btn-sm" id="game-btn-resume">
+                          Resume
+                        </button>
+                        <button type="button" class="btn-outline game-btn-sm" id="game-btn-restart">
+                          Restart
+                        </button>
+                        <button type="button" class="btn-outline game-btn-sm" id="game-btn-title">
+                          Title
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- End-of-Round Summary Overlay (Hanging Boy + Prize Book Tie-In) -->
+                  <div class="shelf-game-overlay shelf-game-overlay--modal" id="shelf-game-over" hidden>
+                    <div class="game-modal-card game-modal-card--summary">
+                      <div class="game-over-mascot boy-pose--hanging">
+                        <img
+                          class="boy-anim-img"
+                          src="./assets/images/boy-hanging.jpg"
+                          alt="Small boy hanging upside down reading a book"
+                          width="76"
+                          height="76"
+                        />
+                      </div>
+                      <h3 class="game-modal-card__title" id="game-over-title">Time’s Up — Great Catch!</h3>
+
+                      <div class="game-stat-row">
+                        <div class="game-stat-tile">
+                          <span class="game-stat-tile__label">SCORE</span>
+                          <strong class="game-stat-tile__val tabular-nums" id="game-over-score">0</strong>
+                        </div>
+                        <div class="game-stat-tile">
+                          <span class="game-stat-tile__label">BOOKS</span>
+                          <strong class="game-stat-tile__val tabular-nums" id="game-over-books">0</strong>
+                        </div>
+                        <div class="game-stat-tile">
+                          <span class="game-stat-tile__label">BEST</span>
+                          <strong class="game-stat-tile__val tabular-nums" id="game-over-best">0</strong>
+                        </div>
+                      </div>
+
+                      <div class="game-prize-strip">
+                        <span class="game-prize-strip__label">CAUGHT PRIZE READ</span>
+                        <span class="game-prize-strip__title" id="game-over-prize-name">The Correspondent</span>
+                      </div>
+
+                      <div class="game-modal-card__actions">
+                        <button type="button" class="btn-crimson game-btn-sm" data-start="true">
+                          Play Again →
+                        </button>
+                        <button type="button" class="btn-outline game-btn-sm" id="game-over-prize-btn">
+                          Inspect Book
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="hero-mascot-plate" aria-live="polite">
+                  <div class="hero-mascot-plate__meta">
+                    <span class="hero-mascot-plate__kicker tabular-nums" id="hero-game-best">
+                      BEST 0
+                    </span>
+                    <span class="hero-mascot-plate__title" id="hero-game-status">
+                      30s Shelf Catch · Catch books &amp; dodge chai
+                    </span>
+                  </div>
+                  <button type="button" class="hero-game-quick-btn" id="hero-game-quick-play">
+                    Play →
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Horizontal Scrollable Genre Index Dock -->
+          <div class="genre-dock-wrap">
+            <div class="genre-dock" aria-label="Browse by genre">
+              <button
+                type="button"
+                class="genre-dock__arrow"
+                id="genre-dock-prev"
+                aria-label="Scroll genres left"
+              >
+                ←
+              </button>
+              <div class="genre-dock__track" id="genre-dock-track"></div>
+              <button
+                type="button"
+                class="genre-dock__arrow"
+                id="genre-dock-next"
+                aria-label="Scroll genres right"
+              >
+                →
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 01: "In the Talk Now" Opening Books Carousel -->
+        <section class="catalog-section reveal" id="talk-now" aria-labelledby="talk-now-heading">
+          <div class="container">
+            <div class="section-header">
+              <div class="section-header__copy">
+                <p class="section-kicker">01. FRONT TABLE · ENTRANCE DISPLAY</p>
+                <h2 class="section-title" id="talk-now-heading">In the Talk Now</h2>
+                <p class="section-subtitle">
+                  The books Indore readers are recommending over chai, picking off our front table,
+                  and passing straight to their friends.
+                </p>
+              </div>
+              <div class="carousel-controls">
+                <button
+                  type="button"
+                  class="carousel-btn"
+                  id="talk-now-prev"
+                  aria-label="Previous trending books"
+                >
+                  ←
+                </button>
+                <button
+                  type="button"
+                  class="carousel-btn"
+                  id="talk-now-next"
+                  aria-label="Next trending books"
+                >
+                  →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="carousel-track"
+            id="talk-now-track"
+            data-testid="talk-now-carousel"
+            aria-label="Titles in the talk now"
+          ></div>
+        </section>
+
+        <!-- Section 2: Book Recommendations (Mood Picks, Surprise Me & Ordered Shelves) -->
+        <section
+          class="finder-section"
+          id="book-recommendations"
+          aria-labelledby="book-recommendations-heading"
+        >
+          <div class="container">
+            <div class="section-header">
+              <div class="section-header__copy">
+                <p class="section-kicker">02. BOOKSELLER CURATED · SHELVES T THROUGH K</p>
+                <h2 class="section-title" id="book-recommendations-heading">Book Recommendations</h2>
+                <p class="section-subtitle">
+                  Pick your reading mood, let us surprise you with a hand-picked gem, or browse
+                  every shelf organized with cover, price, logline, and bookshelf number.
+                </p>
+              </div>
+              <div class="boy-vignette" id="rec-boy-vignette" data-testid="rec-boy-vignette">
+                <div class="boy-vignette__stage boy-pose--walking" id="rec-boy-stage">
+                  <img
+                    class="boy-anim-img"
+                    id="rec-boy-img"
+                    src="./assets/images/boy-walking.jpg"
+                    alt="Small boy walking down bookstore aisles while reading and flipping pages"
+                    width="82"
+                    height="82"
+                  />
+                  <div class="flip-book-badge flip-book-badge--sm" aria-hidden="true">
+                    <div class="flip-book-badge__spread">
+                      <span class="flip-book-badge__half flip-book-badge__half--left"></span>
+                      <span class="flip-book-badge__half flip-book-badge__half--right"></span>
+                      <span class="flip-book-badge__leaf"></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="boy-vignette__copy">
+                  <span class="boy-vignette__kicker" id="rec-boy-kicker">AISLE GUIDE</span>
+                  <p class="boy-vignette__text" id="rec-boy-text">
+                    Walking shelves T–K to match your reading mood.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Reading Mood Bar + Surprise Me + Shelf List -->
+            <div class="mood-bar" role="region" aria-label="Reading mood recommendations">
+              <div class="mood-tabs" id="mood-tabs"></div>
+              <div class="mood-actions">
+                <button type="button" class="btn-crimson" id="surprise-me-btn">
+                  Surprise Me →
+                </button>
+                <button
+                  type="button"
+                  class="btn-outline"
+                  id="toolbar-shelf-list-btn"
+                  aria-label="Open my saved shelf list"
+                >
+                  My Shelf List (<span id="toolbar-saved-count" class="tabular-nums">0</span>)
+                </button>
+              </div>
+            </div>
+            <p class="mood-note" id="mood-note" aria-live="polite"></p>
+
+            <!-- Surprise Me Bookseller Spotlight -->
+            <div
+              class="surprise-spotlight"
+              id="surprise-spotlight"
+              data-testid="surprise-spotlight"
+              hidden
+            ></div>
+
+            <!-- Interactive Filter, Sort & View Mode Toolbar -->
+            <div class="finder-toolbar" role="region" aria-label="Recommendation filters">
+              <div class="finder-toolbar__left">
+                <div class="finder-status" id="finder-status" aria-live="polite">
+                  Showing <span class="tabular-nums">100</span> of <span class="tabular-nums">100</span> books
+                </div>
+                <button type="button" class="finder-reset-btn" id="finder-reset-btn" hidden>
+                  Reset filters
+                </button>
+              </div>
+
+              <div class="finder-toolbar__controls">
+                <div class="finder-select-group">
+                  <label for="finder-sort">Order by</label>
+                  <select id="finder-sort" class="finder-select">
+                    <option value="shelf">Bookshelf Order (T → K)</option>
+                    <option value="talk-now">In the Talk Now First</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="title-asc">Title: A to Z</option>
+                  </select>
+                </div>
+
+                <div class="finder-select-group">
+                  <label for="finder-price">Budget</label>
+                  <select id="finder-price" class="finder-select">
+                    <option value="">All Prices</option>
+                    <option value="350">Under ₹350</option>
+                    <option value="500">Under ₹500</option>
+                    <option value="750">Under ₹750</option>
+                  </select>
+                </div>
+
+                <div class="view-switcher" role="group" aria-label="Catalog display layout">
+                  <button
+                    type="button"
+                    class="view-switcher__btn is-active"
+                    data-view-mode="shelves"
+                    aria-pressed="true"
+                  >
+                    Shelf Carousels
+                  </button>
+                  <button
+                    type="button"
+                    class="view-switcher__btn"
+                    data-view-mode="grid"
+                    aria-pressed="false"
+                  >
+                    Ordered Grid
+                  </button>
+                  <button
+                    type="button"
+                    class="view-switcher__btn"
+                    data-view-mode="map"
+                    aria-pressed="false"
+                  >
+                    Bookshelf Map
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dynamic Results Mount -->
+            <div id="finder-results" data-testid="finder-results"></div>
+          </div>
+        </section>
+
+        <!-- Playful Crimson Marquee Ticker -->
+        <div class="marquee-band" aria-hidden="true">
+          <div class="marquee-track">
+            <span class="marquee-item">
+              <span>Shop No. 45, Apollo Square, Indore</span>
+              <span class="marquee-sep">•</span>
+              <span>Feel-Good Lit &amp; Indie Shelves</span>
+              <span class="marquee-sep">•</span>
+              <span>For Everybody Who Reads</span>
+              <span class="marquee-sep">•</span>
+              <span>Walk In, Browse Every Bookshelf</span>
+              <span class="marquee-sep">•</span>
+            </span>
+            <span class="marquee-item">
+              <span>Shop No. 45, Apollo Square, Indore</span>
+              <span class="marquee-sep">•</span>
+              <span>Feel-Good Lit &amp; Indie Shelves</span>
+              <span class="marquee-sep">•</span>
+              <span>For Everybody Who Reads</span>
+              <span class="marquee-sep">•</span>
+              <span>Walk In, Browse Every Bookshelf</span>
+              <span class="marquee-sep">•</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Visit Store Architectural Spread -->
+        <section class="store-spotlight reveal" id="visit-store" aria-labelledby="visit-heading">
+          <div class="container">
+            <div class="store-split">
+              <figure class="store-media">
+                <div class="store-media__frame">
+                  <img
+                    src="./assets/images/store-interior.jpg"
+                    alt="Warm teak bookshelves inside Reader's Paradise bookstore in Indore"
+                    loading="lazy"
+                  />
+                </div>
+                <figcaption class="store-media__caption">
+                  Fig. 02 — Reading aisles inside Shop No. 45, Apollo Square, Indore.
+                </figcaption>
+              </figure>
+              <div class="store-copy">
+                <p class="section-kicker">03. VISIT STORE · APOLLO SQUARE, INDORE</p>
+                <h2 class="section-title" id="visit-heading">Visit Store</h2>
+                <p class="section-subtitle">
+                  Whether you are hunting for a Japanese healing novel, a Hindi classic, a new manga
+                  volume, or a feel-good read for Sunday afternoon, our shelves are arranged so you
+                  always find something unexpected.
+                </p>
+
+                <ul class="store-details-list">
+                  <li>
+                    <strong>ADDRESS</strong>
+                    Shop No. 45, Apollo Square, L.G, Race Course Rd, Janjeerwala Chouraha, Narayan
+                    Kothi, Indore, Madhya Pradesh 452003
+                  </li>
+                  <li>
+                    <strong>CONTACT &amp; HOURS</strong>
+                    Open Daily · 11:00 AM – 9:00 PM · +91 74009 07447 · readers.paradise@yahoo.com
+                  </li>
+                </ul>
+
+                <div class="store-actions">
+                  <a href="./pages/store.html" class="btn-crimson">Explore Full Shelf Directory →</a>
+                  <a
+                    href="https://www.readersparadise.co"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-outline"
+                  >
+                    Visit readersparadise.co
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bookshelf FAQ (2-Column Editorial Accordion) -->
+        <section class="faq-section reveal" id="faq" aria-labelledby="faq-heading">
+          <div class="container">
+            <div class="faq-layout">
+              <div class="section-header__copy">
+                <p class="section-kicker">04. QUICK ANSWERS</p>
+                <h2 class="section-title" id="faq-heading">Bookshelf FAQ</h2>
+                <p class="section-subtitle">
+                  Everything you need to know about walking straight to your shelf code or holding
+                  books at our Apollo Square store.
+                </p>
+
+                <div class="faq-mascot-card" data-testid="faq-boy-vignette">
+                  <div class="boy-vignette__stage boy-pose--sitting">
+                    <img
+                      class="boy-anim-img"
+                      src="./assets/images/boy-sitting.jpg"
+                      alt="Small boy sitting cross-legged reading a book in a quiet corner"
+                      width="104"
+                      height="104"
+                      loading="lazy"
+                    />
+                    <div class="flip-book-badge flip-book-badge--sm" aria-hidden="true">
+                      <div class="flip-book-badge__spread">
+                        <span class="flip-book-badge__half flip-book-badge__half--left"></span>
+                        <span class="flip-book-badge__half flip-book-badge__half--right"></span>
+                        <span class="flip-book-badge__leaf"></span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="boy-vignette__copy">
+                    <span class="boy-vignette__kicker">READING CORNER</span>
+                    <p class="boy-vignette__text">
+                      Pull a volume, flip a few chapters, and take your time inside Shop No. 45.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-list">
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>How do the bookshelf numbers work when I visit the store?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  Every book in our Book Recommendations carries a shelf code like <strong>A-04</strong> or
+                  <strong>B-02</strong>. The letter marks the physical shelf section inside Shop No.
+                  45, Apollo Square (Front Table <strong>T</strong> through Kids Corner
+                  <strong>K</strong>), and the number points to its slot along the shelf.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>What genres does Reader's Paradise specialize in?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  We celebrate feel-good literature, contemporary fiction, Japanese healing fiction,
+                  timeless classics, romance, mysteries, manga, Hindi literature, poetry, self-help,
+                  and picture books for young readers.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Can I check if a title is in stock or order it from Indore?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-panel">
+                  Yes! Click any book card to see its store price, shelf code, and a direct link to
+                  order on <strong>readersparadise.co</strong>, or call us at
+                  <strong>+91 74009 07447</strong> and we'll hold it at the counter for you.
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Curved Deep-Crimson Footer (#6f0202) -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h2 class="footer-brand">Reader's Paradise</h2>
+            <address class="footer-address">
+              Shop No. 45, Apollo Square, L.G, Race Course Rd,<br />
+              Janjeerwala Chouraha, Narayan Kothi,<br />
+              Indore, Madhya Pradesh 452003<br />
+              +91 74009 07447 · readers.paradise@yahoo.com
+            </address>
+            <div class="footer-links">
+              <a href="#talk-now">In the Talk Now</a>
+              <a href="#book-recommendations">Book Recommendations</a>
+              <a href="./pages/store.html">Shelf Map</a>
+              <a href="#visit-store">Visit Store</a>
+              <a
+                href="https://www.instagram.com/readersparadiseindore/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-showcase">
+            <div class="footer-mascot-plate" data-testid="footer-boy-vignette">
+              <div class="footer-mascot-plate__stage boy-pose--hanging">
+                <img
+                  class="boy-anim-img"
+                  src="./assets/images/boy-hanging.jpg"
+                  alt="Small boy hanging upside down from a rope while reading an open book"
+                  width="168"
+                  height="168"
+                  loading="lazy"
+                />
+                <div class="flip-book-badge flip-book-badge--sm" aria-hidden="true">
+                  <div class="flip-book-badge__spread">
+                    <span class="flip-book-badge__half flip-book-badge__half--left"></span>
+                    <span class="flip-book-badge__half flip-book-badge__half--right"></span>
+                    <span class="flip-book-badge__leaf"></span>
+                  </div>
+                </div>
+              </div>
+              <p class="footer-mascot-plate__caption">
+                Reading from every angle · Shop No. 45
+              </p>
+            </div>
+          </div>
+
+          <div class="footer-newsletter">
+            <h3>Fresh shelf notes</h3>
+            <p>Get notified when new feel-good fiction and special editions land in Indore.</p>
+            <form class="newsletter-form" id="newsletter-form" novalidate>
+              <label class="sr-only" for="newsletter-email">Email Address</label>
+              <input
+                type="email"
+                id="newsletter-email"
+                class="newsletter-input"
+                placeholder="Email Address"
+                required
+              />
+              <div class="newsletter-submit-row">
+                <button type="submit" class="newsletter-submit">
+                  Subscribe <span aria-hidden="true">→</span>
+                </button>
+              </div>
+              <p class="newsletter-msg" id="newsletter-msg" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© <span id="copyright-year">2026</span> Reader's Paradise, Indore. All rights reserved.</span>
+          <span>Made for everybody who reads · Feel-good lit &amp; indie shelves</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Instant Book Details Modal -->
+    <div
+      class="book-modal"
+      id="book-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="book-modal-title"
+      aria-hidden="true"
+    >
+      <div class="book-modal__dialog">
+        <button
+          type="button"
+          class="book-modal__close"
+          id="book-modal-close"
+          aria-label="Close book details"
+        >
+          ×
+        </button>
+        <div id="book-modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Floating Shelf List Trigger (visible when >= 1 book is saved) -->
+    <button
+      type="button"
+      class="shelf-list-fab"
+      id="shelf-list-fab"
+      aria-label="Open my saved shelf list"
+      hidden
+    >
+      <span>My Shelf List</span>
+      <span id="fab-saved-count" class="tabular-nums">0</span>
+    </button>
+
+    <!-- Slide-Over My Shelf List Drawer (Ordered for In-Store Browsing & WhatsApp Hold) -->
+    <div
+      class="shelf-drawer"
+      id="shelf-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="shelf-drawer-title"
+      aria-hidden="true"
+    >
+      <div class="shelf-drawer__panel">
+        <div class="shelf-drawer__head">
+          <div>
+            <h2 id="shelf-drawer-title">My Shelf List</h2>
+            <p>Ordered T → K so you can walk straight through our shelves at Shop No. 45.</p>
+          </div>
+          <button
+            type="button"
+            class="book-modal__close book-modal__close--static"
+            id="shelf-drawer-close"
+            aria-label="Close shelf list"
+          >
+            ×
+          </button>
+        </div>
+
+        <div class="shelf-drawer__list" id="shelf-drawer-list"></div>
+
+        <div class="shelf-drawer__foot">
+          <div class="shelf-drawer__total">
+            <span>Estimated Store Total</span>
+            <strong id="shelf-drawer-total" class="tabular-nums">₹0</strong>
+          </div>
+          <div class="shelf-drawer__btns">
+            <button type="button" class="btn-outline" id="shelf-copy-list-btn">
+              Copy Checklist
+            </button>
+            <a
+              class="btn-crimson"
+              id="shelf-whatsapp-btn"
+              href="https://wa.me/917400907447"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Hold at Store →
+            </a>
+          </div>
+          <button type="button" class="boy-loader__skip" id="shelf-clear-list-btn">
+            Clear saved list
+          </button>
+          <p class="copy-feedback copy-feedback--flush" id="shelf-drawer-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

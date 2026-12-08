@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Details — Reader's Paradise, Indore</title>
+    <meta
+      name="description"
+      content="Full book details, store price, logline, and physical bookshelf number at Reader's Paradise, Apollo Square, Indore."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+  </head>
+  <body>
+    <div class="boy-loader" id="boy-loader" role="status" aria-live="polite">
+      <div class="boy-loader__card">
+        <div class="boy-loader__brand">READER'S PARADISE · INDORE</div>
+        <div class="loader-stage boy-pose--sitting" data-loader-stage>
+          <img
+            class="loader-stage__img"
+            data-loader-img
+            src="../assets/images/boy-sitting.jpg"
+            alt="Small boy reading a book and flipping pages"
+            width="224"
+            height="224"
+          />
+          <div class="flip-book-badge" aria-hidden="true">
+            <div class="flip-book-badge__spread">
+              <span class="flip-book-badge__half flip-book-badge__half--left"></span>
+              <span class="flip-book-badge__half flip-book-badge__half--right"></span>
+              <span class="flip-book-badge__leaf"></span>
+            </div>
+          </div>
+        </div>
+        <p class="boy-loader__caption" data-loader-caption>Pulling this edition from the shelf…</p>
+        <p class="boy-loader__sub" data-loader-subcaption>Shop No. 45, Apollo Square, Indore</p>
+        <div class="boy-loader__track" aria-hidden="true">
+          <div class="boy-loader__bar" data-loader-progress></div>
+        </div>
+        <button type="button" class="boy-loader__skip" data-loader-skip>Open book now</button>
+      </div>
+    </div>
+
+    <header class="site-header is-solid">
+      <div class="site-header__inner">
+        <a href="../index.html" class="brand-link">Reader's Paradise</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="../index.html#talk-now" class="site-nav__link">Talk Now</a>
+          <a href="../index.html#book-recommendations" class="site-nav__link">Recommendations</a>
+          <a href="./store.html" class="site-nav__link">Shelf Map</a>
+          <a href="../index.html#visit-store" class="site-nav__link">Visit Store</a>
+        </nav>
+        <div class="header-actions">
+          <a href="../index.html#book-recommendations" class="btn-primary-nav">All Books →</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="subpage-main">
+      <div class="container">
+        <div id="book-page-content"></div>
+
+        <section class="catalog-section" aria-labelledby="nearby-heading">
+          <div class="section-header">
+            <div class="section-header__copy">
+              <p class="section-kicker">ON THE SAME SHELF</p>
+              <h2 class="section-title" id="nearby-heading">Nearby reads</h2>
+            </div>
+            <div class="boy-vignette">
+              <div class="boy-vignette__stage boy-pose--sitting">
+                <img
+                  class="boy-anim-img"
+                  src="../assets/images/boy-sitting.jpg"
+                  alt="Small boy sitting and flipping pages of a book"
+                  width="82"
+                  height="82"
+                />
+                <div class="flip-book-badge flip-book-badge--sm" aria-hidden="true">
+                  <div class="flip-book-badge__spread">
+                    <span class="flip-book-badge__half flip-book-badge__half--left"></span>
+                    <span class="flip-book-badge__half flip-book-badge__half--right"></span>
+                    <span class="flip-book-badge__leaf"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="boy-vignette__copy">
+                <span class="boy-vignette__kicker">SHELF NEIGHBOURS</span>
+                <p class="boy-vignette__text">Right next door on the very same shelf.</p>
+              </div>
+            </div>
+          </div>
+          <div class="books-grid" id="related-books-grid"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom footer-bottom--flush">
+          <span>Reader's Paradise · Shop No. 45, Apollo Square, Race Course Rd, Indore 452003</span>
+          <a href="../index.html">← Back to All Books</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/book-page.js"></script>
+  </body>
+</html>
